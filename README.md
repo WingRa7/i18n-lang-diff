@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# i18n-lang-diff
 
-## Getting Started
+A minimalist, single-page companion app for developers working with i18n locale JSON files. Upload a source and target locale, translate values in a clean side-by-side UI, and export the updated file — all without ever touching JSON syntax.
 
-First, run the development server:
+**100% client-side.** Your files never leave your browser. No data is sent to any server, logged, or stored.
+
+## Development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# Install dependencies
+pnpm install
+
+# Start development server
 pnpm dev
-# or
-bun dev
+
+# Build for production
+pnpm build
+
+# Lint & format
+pnpm lint
+pnpm format
+
+# Create a bump file for a change (part of your PR)
+pnpm bumpy add
+
+# Release (on main — bumps version, updates changelog, creates git tag)
+pnpm release
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## License
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**i18n-lang-diff** is open source under the [MIT License](LICENSE).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Contributing
 
-## Learn More
+Contributions are welcome. Fork and create a PR. Keep things focused — one change per PR is easiest to review.
 
-To learn more about Next.js, take a look at the following resources:
+This project uses [Bumpy](https://bumpy.varlock.dev) for versioning. Create a bump file with your PR so the changelog stays accurate.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Why Build This?
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+After translating my site I needed a simple UI for my translator to use. Just a clean, minimal focused UI with th ability to export the finished `.json` file.

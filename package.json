@@ -1,18 +1,26 @@
 {
   "name": "i18n-lang-diff",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "biome check",
-    "format": "biome format --write"
+    "format": "biome format --write",
+    "release": "bumpy version && bumpy publish"
   },
   "dependencies": {
+    "lucide-react": "^1.21.0",
     "next": "16.2.9",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-dropzone": "^15.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WingRa7/i18n-lang-diff.git"
   },
   "devDependencies": {
     "@biomejs/biome": "2.2.0",
@@ -20,6 +28,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@varlock/bumpy": "^1.15.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
