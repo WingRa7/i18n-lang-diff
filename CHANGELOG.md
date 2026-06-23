@@ -1,5 +1,12 @@
 # Changelog
 
+
+## 0.1.1
+<sub>2026-06-23</sub>
+
+- *(patch)*
+  Added source/target labels to upload dropzones. Open sourced under MIT with Bumpy versioning and changelog. Added client-side privacy notice to the page and README.
+
 ## 0.1.0 (2026-06-23)
 
 - Initial public release.
